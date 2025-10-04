@@ -1,0 +1,60 @@
+\
+/* Root layout */
+.app-root { font-family: Arial, sans-serif; padding: 1rem; max-width:1200px; margin:0 auto; }
+.site-header { text-align:center; margin-bottom:1rem; }
+.lead { color:#666; }
+
+.container-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+/* Panels */
+.panel { background: #fff; padding:1rem; border-radius:8px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+
+/* Table */
+.demo-table { width:100%; border-collapse: collapse; margin-top:0.5rem; }
+.demo-table th, .demo-table td { border:1px solid #eee; padding:8px; text-align:left; }
+.demo-table thead { background:#f8f8f8; }
+
+/* Selectors demo */
+.selectors-demo .muted { color:#777; }
+.selectors-demo .important { font-weight:700; color:#0a58ca; }
+.selectors-demo .after-demo::after { content: ' →'; color:#c00; font-weight:700; }
+
+/* Flex demo */
+.flex-demo { display:flex; gap:8px; margin-top:0.5rem; }
+.flex-demo .box { flex:1; padding:12px; border-radius:6px; background:linear-gradient(180deg,#fafafa,#eee); text-align:center; }
+.flex-demo .box.special { border:2px dashed #0a58ca; transform:translateY(0); transition:transform .2s ease; }
+.flex-demo .box.special:hover { transform:translateY(-6px); }
+
+/* Animations */
+@keyframes floaty {
+  0% { transform: translateY(0); box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+  50% { transform: translateY(-8px); box-shadow: 0 8px 18px rgba(0,0,0,0.12); }
+  100% { transform: translateY(0); }
+}
+.anim-circle { width:60px; height:60px; border-radius:50%; background:#ff6b6b; display:inline-flex; align-items:center; justify-content:center; color:white; animation: floaty 3s infinite; }
+
+/* Forms */
+.demo-form { display:flex; flex-direction:column; gap:8px; }
+.demo-form label { display:flex; gap:8px; align-items:center; }
+.mensaje { color:#0a8a00; margin-top:8px; }
+
+/* Cards */
+.demo-card { margin-top:8px; padding:10px; border-radius:6px; border:1px solid #eee; background:#fafafa; }
+
+/* Usuario card */
+.usuarios-container { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+.usuario-card { flex: 0 0 200px; padding:12px; border-radius:6px; background: linear-gradient(180deg,#fff,#f3f3f3); border:1px solid #ddd; }
+
+/* Footer */
+.site-footer { text-align:center; margin-top:1rem; color:#666; font-size:0.9rem; }
+
+/* Utilities (ID selector example) */
+#special-highlight { background: linear-gradient(90deg,#fff8e1,#fff); padding:6px; border-left:4px solid #ffc107; }
+
+/* Pseudo-class example */
+.panel:hover { box-shadow: 0 6px 18px rgba(0,0,0,0.08); transform: translateY(-2px); transition: all .18s ease; }
+
